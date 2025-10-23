@@ -1,0 +1,15 @@
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\bin\Debug\net8.0\Downcasting-Implicit-Explicit.exe
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\bin\Debug\net8.0\Downcasting-Implicit-Explicit.deps.json
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\bin\Debug\net8.0\Downcasting-Implicit-Explicit.runtimeconfig.json
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\bin\Debug\net8.0\Downcasting-Implicit-Explicit.dll
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\bin\Debug\net8.0\Downcasting-Implicit-Explicit.pdb
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.AssemblyInfoInputs.cache
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.AssemblyInfo.cs
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.csproj.CoreCompileInputs.cache
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.sourcelink.json
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.dll
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\refint\Downcasting-Implicit-Explicit.dll
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.pdb
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\Downcasting-Implicit-Explicit.genruntimeconfig.cache
+C:\Users\Darya\Desktop\CodeForFuture\Downcasting-Implicit-Explicit\Downcasting-Implicit-Explicit\obj\Debug\net8.0\ref\Downcasting-Implicit-Explicit.dll
